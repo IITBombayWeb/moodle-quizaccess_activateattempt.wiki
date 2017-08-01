@@ -15,22 +15,19 @@ The “Activate Attempt” plugin makes the “Attempt quiz now” button auto-a
 ![](https://lh6.googleusercontent.com/9B6Gda5sKXevaOH1VU7vBw4jL3ar_z5QRfBoUpUaxVNSGdCgWtkuZCbk061BUP4JLaT_860_XGL2RjcI7WxIMiKyIzOYP1txqBk5WTmaAB0x7Gi-HalgyNiWeFmooHOfCTFNrRV2)
 Fig. 1 - Plugin Installation Notification
 
-https://lh5.googleusercontent.com/7faPzzEClFlH404-Rg13KGqkMjNjSGXYCoa0bIONUCW3jvMUbr6GUlK9RUiK8kOpu4tQ_2wkHSRRMeGubvbrFkwTGP-hCvZJUE64JWHvPuHLO9LBCWNt2uMjTvUBbhRtTsR53i0n
-
+![](https://lh5.googleusercontent.com/7faPzzEClFlH404Rg13KGqkMjNjSGXYCoa0bIONUCW3jvMUbr6GUlK9RUiK8kOpu4tQ_2wkHSRRMeGubvbrFkwTGP-hCvZJUE64JWHvPuHLO9LBCWNt2uMjTvUBbhRtTsR53i0n)
 Fig. 2 - Installation Success Notification
 
 ## Usage
 If you enable quiz open time in quiz settings, quiz students will no longer have to manually refresh the page in order to get “Attempt Quiz Now” button at the quiz open timing.
-https://lh6.googleusercontent.com/z5ul069i164ropBRo7L2pLNEigMzMCIkFPjhW3cM2hI1WcfBEA9yrYvdToRf2_r5IDU4KQNISRKkP7rQw5vZtkoSExMf0kBukP5McRRT1_hNdFPin2uv38fNJ1srASyJuTLJ6k3V
 
+![](https://lh6.googleusercontent.com/z5ul069i164ropBRo7L2pLNEigMzMCIkFPjhW3cM2hI1WcfBEA9yrYvdToRf2_r5IDU4KQNISRKkP7rQw5vZtkoSExMf0kBukP5McRRT1_hNdFPin2uv38fNJ1srASyJuTLJ6k3V)
 Fig. 3 - Enabling Quiz Open Time
 
-https://lh6.googleusercontent.com/wwGqpjK0Y-RnTT4KrfbcNW-noWtR7E_OV3UQdE6XxmZQ-JeICdTo0D-Quv4_vXc59pnUbi_F6QmxXQCQtfob4Fo2pyVMe3okkmjH63ojnFWLUOzIQj-dM2VIYrlLWzPZGyvevz9X
-
+![](https://lh6.googleusercontent.com/wwGqpjK0Y-RnTT4KrfbcNW-noWtR7E_OV3UQdE6XxmZQ-JeICdTo0D-Quv4_vXc59pnUbi_F6QmxXQCQtfob4Fo2pyVMe3okkmjH63ojnFWLUOzIQj-dM2VIYrlLWzPZGyvevz9X)
 Fig. 4 - Timer notification if you visit quiz page before quiz open time.
 
-https://lh3.googleusercontent.com/tg9Y0uwS2XbGqD-snUs8wSxRR4U3zjKGpsuzVcUec9RP5C6b1oFVMJpi7lJWKQBdxKM5wHAwkfep_vZZsD-0TYIMTUnDrD96vZDXLTCRN0CR2NiQHQc9Y1lCWjX2ff1Fy_LnbasR
-
+![](https://lh3.googleusercontent.com/tg9Y0uwS2XbGqD-snUs8wSxRR4U3zjKGpsuzVcUec9RP5C6b1oFVMJpi7lJWKQBdxKM5wHAwkfep_vZZsD-0TYIMTUnDrD96vZDXLTCRN0CR2NiQHQc9Y1lCWjX2ff1Fy_LnbasR)
 Fig. 5 - Attempt Quiz Now Button appears without refreshing the page
 
 
