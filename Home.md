@@ -15,7 +15,7 @@ The “Activate Attempt” plugin makes the “Attempt quiz now” button auto-a
 ![](https://lh6.googleusercontent.com/9B6Gda5sKXevaOH1VU7vBw4jL3ar_z5QRfBoUpUaxVNSGdCgWtkuZCbk061BUP4JLaT_860_XGL2RjcI7WxIMiKyIzOYP1txqBk5WTmaAB0x7Gi-HalgyNiWeFmooHOfCTFNrRV2)
 Fig. 1 - Plugin Installation Notification
 
-![](https://lh5.googleusercontent.com/7faPzzEClFlH404Rg13KGqkMjNjSGXYCoa0bIONUCW3jvMUbr6GUlK9RUiK8kOpu4tQ_2wkHSRRMeGubvbrFkwTGP-hCvZJUE64JWHvPuHLO9LBCWNt2uMjTvUBbhRtTsR53i0n)
+![](https://lh5.googleusercontent.com/7faPzzEClFlH404-Rg13KGqkMjNjSGXYCoa0bIONUCW3jvMUbr6GUlK9RUiK8kOpu4tQ_2wkHSRRMeGubvbrFkwTGP-hCvZJUE64JWHvPuHLO9LBCWNt2uMjTvUBbhRtTsR53i0n)
 Fig. 2 - Installation Success Notification
 
 ## Usage
